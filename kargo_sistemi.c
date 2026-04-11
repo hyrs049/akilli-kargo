@@ -4,11 +4,8 @@
 
 int main() {
 
-    /* =============================================
-       DEĞİŞKEN TANIMLAMALARI
-       ============================================= */
     float en, boy, yukseklik, agirlik, birimFiyati;
-    unsigned int adet;                  // adet negatif olamaz → unsigned int
+    unsigned int adet;                 
     int boyBirim, enBirim, yukseklikBirim, agirlikBirim;
     char odemeTipi[30];
     char ozetSecim, sigortaSecim, hizliTeslimatSecim;
@@ -95,12 +92,10 @@ int main() {
     scanf("%s", odemeTipi);
 
 
-    /* =============================================
-       MODÜL 2: GEOMETRİK HESAPLAR
-       ============================================= */
+    
     hacim      = en * boy * yukseklik;
     tabanAlani = en * boy;
-    kosegen    = (float)sqrt(en*en + boy*boy + yukseklik*yukseklik);  // ✅ sqrt + math.h
+    kosegen    = (float)sqrt(en*en + boy*boy + yukseklik*yukseklik); 
 
     printf("\n--- Geometrik Hesaplar ---\n");
     printf("Hacim       : %.4f m^3\n", hacim);
@@ -108,9 +103,7 @@ int main() {
     printf("Kutu Köşegeni (uzay diyagonali): %.4f m\n", kosegen);
 
 
-    /* =============================================
-       MODÜL 3: AĞIRLIK VE BİRİM DÖNÜŞÜMÜ
-       ============================================= */
+   
     printf("\n--- Birim Dönüşümleri ---\n");
     printf("Boy       : %.4f m\n", boy);
     printf("En        : %.4f m\n", en);
