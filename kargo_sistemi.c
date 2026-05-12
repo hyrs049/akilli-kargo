@@ -43,7 +43,7 @@ int main() {
     if (en <= 0) {
         printf("HATA: En sıfır veya negatif olamaz!\n");
         return 1;
-    }
+    } 
     printf("En birimini seçiniz (1 = metre, 2 = santimetre): ");
     scanf("%d", &enBirim);
     if (enBirim == 2) {
