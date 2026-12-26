@@ -1,1 +1,15 @@
+# Derlenmiş programlar
+*.exe
+*.out
+kargo_sistemi
+
+# Derleyici ve editör çıktıları
+build/
+*.o
+*.obj
+*.pdb
+*.ilk
+*.log
 .vscode/
+.vs/
+.idea/
